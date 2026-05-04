@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nayla Ismawardani | Portofolio</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: linear-gradient(135deg, #e6f7ff, #d8f0ff, #c9e8ff);
+            color: #234;
+        }
+
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 8%;
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav h2 {
+            color: #4da6ff;
+            font-size: 28px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            padding: 40px 8%;
+            flex-wrap: wrap;
+        }
+
+        .hero img {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 8px solid white;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        .text {
+            max-width: 520px;
+        }
+
+        .text h1 {
+            font-size: 48px;
+            color: #6bbcff;
+        }
+
+        .text span {
+            color: #3d8bfd;
+        }
+
+        .text p {
+            margin: 15px 0;
+            line-height: 1.8;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 24px;
+            background: #69b8ff;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+        }
+
+        /* Section */
+        section {
+            padding: 60px 8%;
+        }
+
+        .title {
+            text-align: center;
+            font-size: 34px;
+            color: #4da6ff;
+            margin-bottom: 30px;
+        }
+
+        /* Cards Animasi */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+
+            opacity: 0;
+            transform: translateY(60px);
+        }
+
+        .card.show {
+            opacity: 1;
+            transform: translateY(0);
+            transition: 0.8s ease;
+        }
+
+        .card i {
+            font-size: 30px;
+            color: #69b8ff;
+            margin-bottom: 12px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #a8d8ff;
+            color: white;
+            margin-top: 40px;
+        }
+
+        .social {
+            margin-top: 12px;
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .social a {
+            background: #1565c0;
+            color: white;
+            padding: 8px 18px;
+            border-radius: 25px;
+            text-decoration: none;
+        }
+
+        /* Responsive */
+        @media(max-width:768px) {
+
+            .hero {
+                text-align: center;
+            }
+
+            .text h1 {
+                font-size: 38px;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2><i class="fa-solid fa-cloud-moon"></i> Nayla</h2>
+
+        <ul>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#hobi">Hobi</a></li>
+            <li><a href="#usaha">Usaha</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+
+        <img src="IMG-20260321-WA0075.jpg">
+
+        <div class="text">
+            <h1>Halo <br>Saya <span>Nayla Ismawardani</span></h1>
+
+            <p>
+                Mahasiswa jurusan Informatika yang suka mendengarkan musik, suka belajar hal baru, menyukai desain lucu
+                warna biru soft, dan juga suka berbisnis serta mencoba peluang usaha baru.
+            </p>
+
+            <a href="#about" class="btn">Kenal Lebih Dekat</a>
+        </div>
+
+    </section>
+
+    <!-- Tentang -->
+    <section id="about">
+
+        <h2 class="title">Tentang Saya</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <i class="fa-solid fa-user"></i>
+                <h3>Nama</h3>
+                <p>Nayla Ismawardani</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-id-card"></i>
+                <h3>NIM</h3>
+                <p>D0225022</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-laptop-code"></i>
+                <h3>Jurusan</h3>
+                <p>Informatika</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Hobi -->
+    <section id="hobi">
+
+        <h2 class="title">Kegiatan Favorit</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <i class="fa-solid fa-music"></i>
+                <h3>Musik</h3>
+                <p>Suka mendengarkan musik saat santai.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-code"></i>
+                <h3>Coding</h3>
+                <p>Belajar coding dan mencoba hal baru.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-mug-hot"></i>
+                <h3>Healing</h3>
+                <p>Menikmati waktu santai.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Usaha -->
+    <section id="usaha">
+
+        <h2 class="title">Usaha Saya</h2>
+
+        <div class="container">
+
+            <div class="card">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <h3>Jual Pulsa</h3>
+                <p>Melayani isi pulsa all operator.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-wifi"></i>
+                <h3>Paket Data</h3>
+                <p>Menyediakan paket internet.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-handshake"></i>
+                <h3>Pelayanan Ramah</h3>
+                <p>Cepat, amanah, terpercaya.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer">
+            Portofolio Nayla Ismawardani | 2026💙
+            <div class="social">
+                <a href="https://instagram.com" target="_blank">📸 Instagram</a>
+                <a href="https://tiktok.com" target="_blank">🎵 TikTok</a>
+            </div>
+
+    </footer>
+
+    <!-- Script Animasi Card -->
+    <script>
+        function tampilCard() {
+
+            let cards = document.querySelectorAll(".card");
+
+            cards.forEach((card, index) => {
+
+                let posisi = card.getBoundingClientRect().top;
+                let layar = window.innerHeight;
+
+                if (posisi < layar - 50) {
+
+                    setTimeout(() => {
+                        card.classList.add("show");
+                    }, index * 250);
+
+                }
+
+            });
+
+        }
+
+        window.addEventListener("scroll", tampilCard);
+        window.addEventListener("load", tampilCard);
+    </script>
+
+</body>
+
+</html>
